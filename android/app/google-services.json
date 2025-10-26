@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18369912131",
+    "project_id": "myguardiandose",
+    "storage_bucket": "myguardiandose.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18369912131:android:9889d84b9380d3f1f8a3f6",
+        "android_client_info": {
+          "package_name": "com.example.myguardiandose"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDemNQ0SRSzQbGBJL7viDNKfSkCxdvkt7s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

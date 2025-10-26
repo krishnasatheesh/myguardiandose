@@ -1,0 +1,48 @@
+name: myguardiandose
+description: "My Guardian Dose - A smart, portable pill dispenser companion app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  google_fonts: ^6.3.1
+  shared_preferences: ^2.3.2
+  intl: ^0.20.2
+  flutter_local_notifications: ^19.3.1
+  timezone: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4  # Fixed to latest stable
+  flutter_native_splash: ^2.4.6
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/myguardiandoselogo.png
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/myguardiandoselogo.png"
+  adaptive_icon_background: "#FAF5F2"  # Matches your splash theme
+  adaptive_icon_foreground: "assets/icon/myguardiandoselogo.png"
+
+flutter_native_splash:
+  color: "#FAF5F2"  # Soft cream background
+  image: assets/icon/myguardiandoselogo.png
+  android: true
+  ios: true
+  # Optional: Add dark mode
+  # color_dark: "#1B2A41"  # Dark navy
+  # image_dark: assets/icon/myguardiandoselogo.png
